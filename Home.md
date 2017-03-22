@@ -10,4 +10,4 @@
 # About
 This repository contains Project 3 for CS329E Elements of Software Engineering at The University of Texas at Austin. 
 
-Our group chose to implement a website called GameReview, which is designed to track video game ratings.
+Our group chose to implement a video game library, which provides an overview of each video game, with information regarding the game's background and technical specifications.
