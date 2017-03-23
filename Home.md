@@ -1,4 +1,4 @@
-# Group **Six on the Beach**
+# Group - Six on the Beach
 **Members:**
 1. Nolan Bentley
 2. Doris Hui
