@@ -1,5 +1,5 @@
 # Background
-The objective of our project was to develop a website using several modern technologies such as GitHub pages to host the website and version control, [Namecheap](https://nc.me/) to find a domain name, and [Slack](www.slack.com/) to collaborate with team members. We used HTML, CSS, and Javascript to create the website. 
+The objective of our project was to develop a website using several modern technologies such as [GitHub Pages](https://pages.github.com/) to host the website and version control, [Namecheap](https://nc.me/) to find a domain name, and [Slack](www.slack.com/) to collaborate with team members. We used [HTML](http://www.w3schools.com/html/html_intro.asp), [CSS](http://www.w3schools.com/css/css_intro.asp), and [Javascript](http://www.w3schools.com/js/js_intro.asp) to create the website. 
 
 We chose the topic of video games in order to benefit both players and developers. Gamers can use the site to inform their decision when considering the purchase of a new game; this enhances their video game experience, as they are able to assess their potential enjoyment of a game before buying it. Developers also benefit, as the website helps to attract interested gamers into their customer base.
 # Problem
