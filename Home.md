@@ -10,4 +10,4 @@
 # About
 This repository contains Project 3 for the Spring 2017 CS329E Elements of Software Engineering course at The University of Texas at Austin. 
 
-Our group chose to implement a video game library, which provides an overview of each video game, with information regarding the game's background and specifications.
+The groups's goal was implement a video game library, which provides an overview of each video game, with information regarding the game's background and specifications.
