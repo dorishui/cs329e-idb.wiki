@@ -1,4 +1,7 @@
 # Group: Six on the Beach
+
+<a href="https://ibb.co/g6rX0a"><img src="https://preview.ibb.co/m7n5La/1.jpg" alt="1" border="0"></a><br /><a target='_blank' href='https://imgbb.com/'></a>
+
 **Members:**
 1. [Nolan Bentley](https://github.com/nrb794/)
 2. [Doris Hui](https://github.com/dorishui/)
@@ -6,7 +9,6 @@
 4. [Juan Ramos](https://github.com/jdramosf/)
 5. [Bella Shah](https://github.com/bellashah/)
 6. [Hyunjoo Song](https://github.com/hyunjoosong/)
-
 # About
 This repository contains Project 3 for the Spring 2017 CS329E Elements of Software Engineering course at The University of Texas at Austin. 
 
