@@ -1,5 +1,5 @@
 # Group Six on the Beach
-#### Members:
+**Members:**
 1. Nolan Bentley
 2. Doris Hui
 3. Ananya Kaushik
