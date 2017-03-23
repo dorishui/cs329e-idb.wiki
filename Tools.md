@@ -3,7 +3,7 @@
 
 <a href="https://ibb.co/byAxYv"><img src="https://preview.ibb.co/gEWRRF/slack.png" alt="slack" border="0"></a><br /><a target='_blank' href='https://imgbb.com/'></a>
 
-The image above shows the successful integration in the Slack App Directory. With the integration, all commits, issue activity, and pull request activity from our code repository is posted to the _#general_ channel on Slack.
+The image above shows the successful integration in the Slack App Directory. With the integration, all commits, issue activity, and pull request activity from our code repository is posted to the _#general_ channel on Slack in real time.
 # Development
 In order to develop the website, we used HyperText Markup Language ([HTML](http://www.w3schools.com/html/html_intro.asp)) as the markup language and Cascading Style Sheets ([CSS](http://www.w3schools.com/css/css_intro.asp)) for layout and design elements. [Javascript](http://www.w3schools.com/js/js_intro.asp) is a high level programming language which can be used to make websites interactive. We used Javascript to create an interactive gallery of images for our splash page to attract the user. 
 
