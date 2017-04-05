@@ -10,6 +10,6 @@
 5. [Bella Shah](https://github.com/bellashah/)
 6. [Hyunjoo Song](https://github.com/hyunjoosong/)
 # About
-This repository contains Project 3 for the Spring 2017 CS329E Elements of Software Engineering course at The University of Texas at Austin, instructed by Professor Fares Fraij.
+This repository contains Project 4 for the Spring 2017 CS329E Elements of Software Engineering course at The University of Texas at Austin, instructed by Professor Fares Fraij.
 
 The groups's objective was to implement a video game library, which provides an overview of each video game, with information regarding the game's background and specifications.
