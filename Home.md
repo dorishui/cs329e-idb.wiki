@@ -1,6 +1,6 @@
 # Group: Six on the Beach
 
-<a href="https://ibb.co/g6rX0a"><img src="https://preview.ibb.co/m7n5La/1.jpg" alt="1" border="0"></a><br /><a target='_blank' href='https://imgbb.com/'></a>
+<a href="https://ibb.co/bDAX85"><img src="https://preview.ibb.co/jghOFk/8b3147e1414102b291b4.jpg" alt="SixOnTheBeach" border="0"></a>
 
 **Members:**
 1. [Nolan Bentley](https://github.com/nrb794/)
