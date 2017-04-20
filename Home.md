@@ -12,4 +12,4 @@
 # About
 This repository contains Project 5 for the Spring 2017 CS329E Elements of Software Engineering course at The University of Texas at Austin, instructed by Professor Fares Fraij.
 
-The group's objective was to implement a video game library, which provides an overview of each video game, with information regarding the game's background and specifications.
+The group's objective was to implement a video game library, which provides an overview of each video game, with information regarding the game's background, developers and platform avaliability.
